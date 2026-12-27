@@ -1,6 +1,4 @@
-"""Gerador de frases de teaser, feito somente em Python.
-
-Para executar:  streamlit run app.py
+"""
 Licença do código: MIT (c) 2026, colaboradores do Doomsday Text Generator
 """
 import random
@@ -32,7 +30,7 @@ IDEIAS = [
     "Nada será como antes\n{assunto}\n{ano}",
     "Você achou que tinha acabado?\n{assunto}\nEm {ano}",
 ]
-FRASE_INICIAL = "As artes de Brawl Stars voltam em 2027"
+FRASE_INICIAL = "Steve Rogers Will Return In Avengers: Doomsday"
 
 
 def medir_linha(linha, fonte, espaco):
