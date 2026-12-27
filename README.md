@@ -20,8 +20,7 @@
 Na caixa **Frases**, digite o seu texto. Cada linha vira uma cena, até 6.
 
 ```text
-Algo está chegando
-As artes de Brawl Stars voltam em 2027
+ALGO ESTÁ CHEGANDO EM AVENGERS: DOOMSDAY
 ```
 
 Depois, clique fora da caixa (ou aperte `Ctrl + Enter`) para atualizar a imagem.
@@ -61,8 +60,8 @@ Clique em **Baixar imagem PNG**. Com várias cenas, use **Baixar todas as cenas 
 
 <div align="center">
 
-**Feito com 🖤 e 💜**
+**FEITO POR J-BRUNTK**
 
-<sub>Projeto de fã, sem vínculo com marcas citadas</sub>
+<sub>Projeto de fã, sem vínculo com marcas citadas, e sem interesses finceceitos a parte</sub>
 
 </div>
