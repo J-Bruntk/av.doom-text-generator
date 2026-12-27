@@ -1,5 +1,5 @@
 """
-Licença do código: MIT (c) 2026, colaboradores do Doomsday Text Generator
+Licença do código: MIT (c) 2026
 """
 import random
 from io import BytesIO
