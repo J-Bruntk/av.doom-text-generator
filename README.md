@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="imagens/capa.png" alt="Doomsday Text Generator" width="100%">
 
 ### Crie o seu teaser de cinema em poucos cliques 💜
 
@@ -62,8 +61,8 @@ Clique em **Baixar imagem PNG**. Com várias cenas, use **Baixar todas as cenas 
 
 <div align="center">
 
-**Feito com 🖤 e 💜**
+**Feito com 🖤 J.j.BruNtk**
 
-<sub>Projeto de fã, sem vínculo com marcas citadas</sub>
+<sub>Projeto de fã, sem vínculo com quaisquer marcas citadas</sub>
 
 </div>
