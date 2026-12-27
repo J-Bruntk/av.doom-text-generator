@@ -6,7 +6,7 @@ Um editor de frases com estética de teaser cinematográfico: fundo preto, texto
 
 Depois de publicar no GitHub Pages, o site ficará disponível em um endereço semelhante a:
 
-`https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
+`https://j-bruntk.github.io/av.doom-text-generator/`
 
 ## Funcionalidades
 
