@@ -29,7 +29,7 @@
 | 🔤 **Fonte** | Carlito inclusa ou a sua `.ttf` / `.otf` |
 
 <div align="center">
-<img src="imagens/exemplo.png" alt="Exemplo gerado" width="85%">
+<img src="exemplo.png" alt="Exemplo gerado" width="85%">
 </div>
 
 ## 🖤 Instalação
