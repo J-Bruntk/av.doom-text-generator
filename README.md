@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="imagens/capa.png" alt="Doomsday Text Generator" width="100%">
+<img src="capa.png" alt="Doomsday Text Generator" width="100%">
 
 <br>
 
